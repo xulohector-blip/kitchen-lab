@@ -1,5 +1,5 @@
-// Kitchen Lab Alfa 9. Only the public application shell is cached, never authenticated API responses.
-const CACHE='kitchen-lab-shell-v9';
+// Kitchen Lab Beta 1. Only the public application shell is cached, never authenticated API responses.
+const CACHE='kitchen-lab-shell-beta1';
 const ROOT=new URL('./',self.location.href).href;
 const ASSETS=['index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(x=>new URL(x,ROOT).href);
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
