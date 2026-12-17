@@ -1,5 +1,5 @@
-// Kitchen Lab 1.0 RC7. Only the public application shell is cached, never authenticated API responses.
-const CACHE='kitchen-lab-shell-1rc7';
+// Kitchen Lab 1.0 RC8. Only the public application shell is cached, never authenticated API responses.
+const CACHE='kitchen-lab-shell-1rc8';
 const ROOT=new URL('./',self.location.href).href;
 const ASSETS=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png','beta3.css','brand-pot.webp','pot-motion.webp','art-inventory.webp','art-shopping.webp','art-cook.webp','art-assistant.webp'].map(x=>new URL(x,ROOT).href);
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
