@@ -1,6 +1,6 @@
-// Kitchen Lab 1.0 RC9. Cache only the public application shell; never replace it with an older release.
-const VERSION=9;
-const CACHE='kitchen-lab-shell-1rc9';
+// Kitchen Lab 1.0 RC10. Cache only the public application shell; never replace it with an older release.
+const VERSION=10;
+const CACHE='kitchen-lab-shell-1rc10';
 const ROOT=new URL('./',self.location.href).href;
 const ASSETS=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png','beta3.css','brand-pot.webp','pot-motion.webp','art-inventory.webp','art-shopping.webp','art-cook.webp','art-assistant.webp'].map(x=>new URL(x,ROOT).href);
 async function shellVersion(response){if(!response?.ok)return 0;try{const html=await response.clone().text();return Number(html.match(/<title>Kitchen Lab\s*·\s*1\.0 RC(\d+)<\/title>/i)?.[1]||0);}catch{return 0;}}
