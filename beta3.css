@@ -22,3 +22,17 @@ button{border-radius:15px;box-shadow:0 3px 8px #0000000a;transition:filter .14s,
 
 /* RC1: compact photo review and accessible modal controls. */
 .kl-photo-row{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;align-items:start}.kl-photo-row .full{grid-column:1/-1}.kl-photo-row .checkrow{margin:0}.kl-photo-row details{padding:8px;border:1px solid var(--line);border-radius:12px}.kl-photo-row details summary{cursor:pointer;font-weight:600}.kl-photo-row input,.kl-photo-row select{min-width:0;width:100%}.kl4offer summary{line-height:1.35;overflow-wrap:anywhere}.dialog> .row:first-child{position:sticky;top:0;z-index:3;background:var(--paper);padding:4px 0}.dialog> .row:first-child h2{margin:0}.kl4offer summary{cursor:pointer}.kl-photo-row small{overflow-wrap:anywhere}
+
+/* RC12: shrink intrinsic widths instead of clipping the screen; keep form controls reachable. */
+.layout,.main,#app,.card,.kl-voice-shell,.dialog,form,.formgrid,.grid,.row,.actions{min-width:0;max-width:100%}
+.card,.notice,.kl4chat,.kl-msg,.kl12-answer,.cloud-banner{overflow-wrap:anywhere}
+.formgrid,.kl-photo-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+form input:not([type=checkbox]):not([type=radio]),form select,form textarea,input[type=file]{min-width:0;max-width:100%;width:100%}
+form button,.actions>button{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.kl12-answer>div{white-space:pre-wrap;margin:6px 0}
+.kl12-answer small{display:block;color:inherit;font-weight:650}
+.kl12-query .actions button{flex:1}
+@media(max-width:900px){.layout{display:block;width:100%;max-width:100%}.side{display:none}.main{width:100%;max-width:100%;padding:13px 13px 112px}.mobile{display:flex;position:fixed;left:8px;right:8px;bottom:max(7px,env(safe-area-inset-bottom));padding:6px;background:var(--klNav);border:1px solid #ffffff25;border-radius:24px;gap:3px;z-index:10}.mobile button{flex:1;min-width:0;min-height:54px;color:#f6ddd1;font-size:.68rem;border-radius:17px;box-shadow:none;padding:5px 2px;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}.mobile button.active{background:linear-gradient(145deg,#f9c182,#ff9350);color:#441b20}.top{min-width:0;max-width:100%}.top .actions{flex-shrink:0}.top .tag{overflow-wrap:anywhere}.kl-header-brand>div:last-child{min-width:0}.cooking-focus .mobile{display:none}.cooking-focus .main{padding-bottom:18px}}
+@media(max-width:430px){.grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}.kl12-query .actions button{min-width:100px}}
+
+@media(min-width:901px){.layout{max-width:1450px}}
